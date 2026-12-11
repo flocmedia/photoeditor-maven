@@ -3,8 +3,8 @@
   <groupId>com.flocmedia</groupId>
   <artifactId>photoeditor</artifactId>
   <versioning>
-    <latest>0.0.0-2f8f9ab029</latest>
-    <release>0.0.0-2f8f9ab029</release>
+    <latest>0.0.0-593d89e502</latest>
+    <release>0.0.0-593d89e502</release>
     <versions>
       <version>0.0.0-796c986ab4</version>
       <version>0.0.0-76745432a4</version>
@@ -65,7 +65,8 @@
       <version>0.0.0-1a03fee4c5</version>
       <version>0.0.0-a605a5fb5d</version>
       <version>0.0.0-2f8f9ab029</version>
+      <version>0.0.0-593d89e502</version>
     </versions>
-    <lastUpdated>20261118103418</lastUpdated>
+    <lastUpdated>20261211013923</lastUpdated>
   </versioning>
 </metadata>
